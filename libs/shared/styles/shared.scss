@@ -1,0 +1,14 @@
+@use 'material-design-icons-iconfont/dist/material-design-icons.css';
+
+@use 'ace-adaptive-colors';
+@use 'ace-category-colors';
+@use 'ace-semantic-props';
+
+// Note: box-sizing and body margins/padding/font are handled by ace-theme.
+@use 'ace-theme';
+@use 'ace-banner';
+
+// Add styles required for CDK dialogs when not using Angular Material.
+// (They're automatically included with an Angular Material theme.)
+@use '@angular/cdk' as cdk;
+@include cdk.overlay();

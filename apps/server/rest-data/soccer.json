@@ -1,0 +1,59 @@
+{
+  "players": [
+    {
+      "id": "82768ce13fb4",
+      "name": "Zuri Bond"
+    },
+    {
+      "id": "e70a61926c71",
+      "name": "Gabriella Reilly"
+    },
+    {
+      "id": "d231b50c3ad0",
+      "name": "Quinn Weber"
+    },
+    {
+      "id": "5a70704718b5",
+      "name": "Luisa Ramos"
+    },
+    {
+      "id": "7c9a7c5b5320",
+      "name": "Sofia Arroyo"
+    }
+  ],
+  "games": [
+    {
+      "id": "6c7bcf71c3e9",
+      "name": "Friendly Scrimmage",
+      "date": "2026-1-25",
+      "location": "Local Soccer Arena",
+      "players": ["82768ce13fb4", "e70a61926c71", "5a70704718b5"]
+    }
+  ],
+  "shotsOnGoal": [
+    {
+      "id": "e8c03d731016",
+      "player": "82768ce13fb4",
+      "game": "6c7bcf71c3e9",
+      "assist": "e70a61926c71",
+      "scored": true,
+      "minute": 10
+    }
+  ],
+  "cards": [
+    {
+      "id": "a4ef3e536cdf",
+      "type": "red",
+      "game": "6c7bcf71c3e9",
+      "player": "82768ce13fb4",
+      "minute": 30
+    },
+    {
+      "id": "b73fae615614",
+      "type": "yellow",
+      "game": "6c7bcf71c3e9",
+      "player": "5a70704718b5",
+      "minute": 50
+    }
+  ]
+}

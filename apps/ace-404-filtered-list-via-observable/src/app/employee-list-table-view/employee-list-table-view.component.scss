@@ -1,0 +1,12 @@
+table {
+  user-select: none;
+}
+
+a {
+  cursor: pointer;
+}
+
+.highlighted {
+  color: var(--ace-on-highlight-color);
+  background-color: var(--ace-highlight-color);
+}

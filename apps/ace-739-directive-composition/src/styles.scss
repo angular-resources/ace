@@ -1,0 +1,19 @@
+app-root p {
+  padding: 1rem;
+  margin: 0;
+
+  .description {
+    display: inline-block;
+    color: light-dark(
+      var(--ace-adaptive-black),
+      var(--ace-adaptive-white)
+    );
+    background-color: color-mix(
+      in srgb,
+      light-dark(var(--ace-adaptive-white), var(--ace-adaptive-black)),
+      transparent
+    );
+    border-radius: 5px;
+    padding: 10px;
+  }
+}

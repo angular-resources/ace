@@ -1,0 +1,20 @@
+<nav>
+  <h1>Video Stat Tracker</h1>
+  <ul>
+    <li
+      routerLinkActive="active-link"
+      [routerLinkActiveOptions]="{
+        paths: 'subset',
+        fragment: 'ignored',
+        matrixParams: 'ignored',
+        queryParams: 'ignored',
+      }"
+    >
+      <a routerLink="dashboard">Dashboard</a>
+    </li>
+  </ul>
+</nav>
+
+<div class="content">
+  <router-outlet />
+</div>

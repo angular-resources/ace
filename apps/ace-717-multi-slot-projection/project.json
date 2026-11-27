@@ -1,0 +1,112 @@
+{
+  "name": "ace-717-multi-slot-projection",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ace-717-multi-slot-projection/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": {
+          "base": "dist/apps/ace-717-multi-slot-projection",
+          "browser": ""
+        },
+        "index": "apps/ace-717-multi-slot-projection/src/index.html",
+        "browser": "apps/ace-717-multi-slot-projection/src/main.ts",
+        "polyfills": [],
+        "tsConfig": "apps/ace-717-multi-slot-projection/tsconfig.app.json",
+        "assets": [
+          "apps/ace-717-multi-slot-projection/src/favicon.ico",
+          "apps/ace-717-multi-slot-projection/src/assets",
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/abc",
+            "output": "/assets/"
+          },
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/shared",
+            "output": "/assets/"
+          }
+        ],
+        "styles": [
+          "libs/shared/styles/shared.scss",
+          "apps/ace-717-multi-slot-projection/src/styles.scss"
+        ],
+        "scripts": ["libs/shared/scripts/ace-banner.js"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["libs/shared/styles"]
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "namedChunks": true
+        }
+      }
+    },
+
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "ace-717-multi-slot-projection:build"
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "coverage": true
+        }
+      }
+    },
+    "serve-static": {
+      "executor": "@nx/web:file-server",
+      "options": {
+        "buildTarget": "ace-717-multi-slot-projection:build",
+        "port": 4300
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "options": {
+        "port": 4300,
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ace-717-multi-slot-projection:build:production"
+        },
+        "development": {
+          "buildTarget": "ace-717-multi-slot-projection:build:development"
+        }
+      }
+    }
+  }
+}
