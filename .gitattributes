@@ -1,0 +1,10 @@
+# Exclude files that shouldn't appear in git archive zips
+
+# Instructor guidance and explanation files
+_*.md export-ignore
+
+# Workshop files
+workshop.md export-ignore
+
+# Various repo development files
+.gitattributes export-ignore

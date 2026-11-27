@@ -1,0 +1,118 @@
+{
+  "name": "ace-731-form-array",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ace-731-form-array/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": {
+          "base": "dist/apps/ace-731-form-array",
+          "browser": ""
+        },
+        "index": "apps/ace-731-form-array/src/index.html",
+        "browser": "apps/ace-731-form-array/src/main.ts",
+        "polyfills": [],
+        "tsConfig": "apps/ace-731-form-array/tsconfig.app.json",
+        "assets": [
+          "apps/ace-731-form-array/src/favicon.ico",
+          "apps/ace-731-form-array/src/assets",
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/abc",
+            "output": "/assets/"
+          },
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/shared",
+            "output": "/assets/"
+          }
+        ],
+        "styles": [
+          "libs/shared/styles/shared.scss",
+          "apps/ace-731-form-array/src/styles.scss"
+        ],
+        "scripts": ["libs/shared/scripts/ace-banner.js"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["libs/shared/styles"]
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "namedChunks": true
+        }
+      }
+    },
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "ace-731-form-array:build"
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "coverage": true
+        }
+      }
+    },
+    "serve-static": {
+      "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "ace-731-form-array:build",
+        "port": 4300
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "options": {
+        "port": 4300,
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ace-731-form-array:build:production"
+        },
+        "development": {
+          "buildTarget": "ace-731-form-array:build:development"
+        }
+      },
+      "readyWhen": {
+        "signal": true
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": "ace-801-example-load-http-with-retry",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ace-801-example-load-http-with-retry/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": {
+          "base": "dist/apps/ace-801-example-load-http-with-retry",
+          "browser": ""
+        },
+        "index": "apps/ace-801-example-load-http-with-retry/src/index.html",
+        "browser": "apps/ace-801-example-load-http-with-retry/src/main.ts",
+        "polyfills": [],
+        "tsConfig": "apps/ace-801-example-load-http-with-retry/tsconfig.app.json",
+        "assets": [
+          "apps/ace-801-example-load-http-with-retry/src/favicon.ico",
+          "apps/ace-801-example-load-http-with-retry/src/assets",
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/abc",
+            "output": "/assets/"
+          },
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/shared",
+            "output": "/assets/"
+          }
+        ],
+        "styles": [
+          "libs/shared/styles/shared.scss",
+          "apps/ace-801-example-load-http-with-retry/src/styles.scss"
+        ],
+        "scripts": ["libs/shared/scripts/ace-banner.js"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["libs/shared/styles"]
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "namedChunks": true
+        }
+      }
+    },
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "ace-801-example-load-http-with-retry:build"
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "coverage": true
+        }
+      }
+    },
+    "serve-static": {
+      "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "ace-801-example-load-http-with-retry:build",
+        "port": 4300
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "options": {
+        "port": 4300,
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ace-801-example-load-http-with-retry:build:production"
+        },
+        "development": {
+          "buildTarget": "ace-801-example-load-http-with-retry:build:development"
+        }
+      },
+      "readyWhen": {
+        "signal": true
+      }
+    }
+  }
+}

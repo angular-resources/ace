@@ -1,0 +1,118 @@
+{
+  "name": "ace-812-legacy-template-forms",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ace-812-legacy-template-forms/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": {
+          "base": "dist/apps/ace-812-legacy-template-forms",
+          "browser": ""
+        },
+        "index": "apps/ace-812-legacy-template-forms/src/index.html",
+        "browser": "apps/ace-812-legacy-template-forms/src/main.ts",
+        "polyfills": ["zone.js"],
+        "tsConfig": "apps/ace-812-legacy-template-forms/tsconfig.app.json",
+        "assets": [
+          "apps/ace-812-legacy-template-forms/src/favicon.ico",
+          "apps/ace-812-legacy-template-forms/src/assets",
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/abc",
+            "output": "/assets/"
+          },
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/shared",
+            "output": "/assets/"
+          }
+        ],
+        "styles": [
+          "libs/shared/styles/shared.scss",
+          "apps/ace-812-legacy-template-forms/src/styles.scss"
+        ],
+        "scripts": ["libs/shared/scripts/ace-banner.js"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["libs/shared/styles"]
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "namedChunks": true
+        }
+      }
+    },
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "ace-812-legacy-template-forms:build"
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "coverage": true
+        }
+      }
+    },
+    "serve-static": {
+      "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "ace-812-legacy-template-forms:build",
+        "port": 4300
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "options": {
+        "port": 4300,
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ace-812-legacy-template-forms:build:production"
+        },
+        "development": {
+          "buildTarget": "ace-812-legacy-template-forms:build:development"
+        }
+      },
+      "readyWhen": {
+        "signal": true
+      }
+    }
+  }
+}

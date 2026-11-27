@@ -1,0 +1,117 @@
+{
+  "name": "ace-815-legacy-if-for-structural-directives",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ace-815-legacy-if-for-structural-directives/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": {
+          "base": "dist/apps/ace-815-legacy-if-for-structural-directives",
+          "browser": ""
+        },
+        "index": "apps/ace-815-legacy-if-for-structural-directives/src/index.html",
+        "browser": "apps/ace-815-legacy-if-for-structural-directives/src/main.ts",
+        "polyfills": ["zone.js"],
+        "tsConfig": "apps/ace-815-legacy-if-for-structural-directives/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/ace-815-legacy-if-for-structural-directives/public"
+          },
+          {
+            "glob": "**/*",
+            "input": "libs/shared/assets/shared",
+            "output": "/assets/"
+          }
+        ],
+        "styles": [
+          "libs/shared/styles/shared.scss",
+          "apps/ace-815-legacy-if-for-structural-directives/src/styles.scss"
+        ],
+        "scripts": ["libs/shared/scripts/ace-banner.js"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["libs/shared/styles"]
+        }
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      }
+    },
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "ace-815-legacy-if-for-structural-directives:build"
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "coverage": true
+        }
+      }
+    },
+    "serve-static": {
+      "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "ace-815-legacy-if-for-structural-directives:build",
+        "port": 4300,
+        "staticFilePath": "dist/apps/ace-815-legacy-if-for-structural-directives/browser",
+        "spa": true
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "options": {
+        "port": 4300,
+        "proxyConfig": "proxy.conf.json"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "ace-815-legacy-if-for-structural-directives:build:production"
+        },
+        "development": {
+          "buildTarget": "ace-815-legacy-if-for-structural-directives:build:development"
+        }
+      },
+      "readyWhen": {
+        "signal": true
+      }
+    }
+  }
+}
