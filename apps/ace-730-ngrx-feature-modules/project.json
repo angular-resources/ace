@@ -72,7 +72,6 @@
         }
       }
     },
-
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
@@ -92,6 +91,10 @@
     },
     "serve-static": {
       "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
       "options": {
         "buildTarget": "ace-730-ngrx-feature-modules:build",
         "port": 4300
@@ -112,6 +115,9 @@
         "development": {
           "buildTarget": "ace-730-ngrx-feature-modules:build:development"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     }
   }

@@ -85,6 +85,10 @@
     },
     "serve-static": {
       "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
       "options": {
         "buildTarget": "ace-000-preparation-and-introduction:build",
         "port": 4300
@@ -105,6 +109,9 @@
         "development": {
           "buildTarget": "ace-000-preparation-and-introduction:build:development"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     }
   }

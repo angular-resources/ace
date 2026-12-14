@@ -496,9 +496,11 @@ export default [
 
   // Loosen a few restrictions on the demo API server.
   {
-    files: ['apps/server/**/*.ts'],
+    files: ['apps/server/*.js', 'apps/server/**/*.ts'],
     rules: {
       'no-param-reassign': ['off', { props: true }],
+
+      'tsdoc/syntax': 'off',
 
       '@angular-eslint/use-injectable-provided-in': 'off',
 

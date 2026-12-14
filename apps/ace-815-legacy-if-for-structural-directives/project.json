@@ -63,7 +63,6 @@
         }
       }
     },
-
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
@@ -83,6 +82,10 @@
     },
     "serve-static": {
       "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
       "options": {
         "buildTarget": "ace-815-legacy-if-for-structural-directives:build",
         "port": 4300,
@@ -105,6 +108,9 @@
         "development": {
           "buildTarget": "ace-815-legacy-if-for-structural-directives:build:development"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     }
   }

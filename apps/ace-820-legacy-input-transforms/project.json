@@ -61,7 +61,6 @@
         }
       }
     },
-
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
@@ -81,6 +80,10 @@
     },
     "serve-static": {
       "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
       "options": {
         "buildTarget": "ace-820-legacy-input-transforms:build",
         "port": 4300,
@@ -102,6 +105,9 @@
         "development": {
           "buildTarget": "ace-820-legacy-input-transforms:build:development"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     }
   }
