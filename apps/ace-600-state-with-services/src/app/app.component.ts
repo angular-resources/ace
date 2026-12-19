@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { NotificationManagerComponent } from './notification-manager/notification-manager.component';
 
@@ -6,6 +6,5 @@ import { NotificationManagerComponent } from './notification-manager/notificatio
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [NotificationManagerComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

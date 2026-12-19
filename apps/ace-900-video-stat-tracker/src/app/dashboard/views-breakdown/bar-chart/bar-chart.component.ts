@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 import { GraphData, Rect } from '../graph-helper';
 
@@ -6,7 +6,6 @@ import { GraphData, Rect } from '../graph-helper';
   selector: 'vst-bar-chart',
   templateUrl: './bar-chart.component.html',
   styleUrl: './bar-chart.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BarChartComponent {
   public readonly graphData = input.required<GraphData | undefined>();

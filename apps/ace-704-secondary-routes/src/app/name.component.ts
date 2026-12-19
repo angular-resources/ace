@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-name',
@@ -6,7 +6,6 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
     <header>Hello {{ name() || 'Random Citizen' }}!</header>
     <p>I am a sample component.</p>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NameComponent {
   public readonly name = input<string>();

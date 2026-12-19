@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 
 import { ToDoListComponent } from '../../todo-list/todo-list.component';
@@ -12,7 +12,6 @@ import { WorkTaskListService } from './work-task-list.service';
   selector: 'app-work-task-list',
   templateUrl: './work-task-list.component.html',
   imports: [ToDoListComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class WorkTaskListComponent {
   private readonly workTaskListService = inject(WorkTaskListService);

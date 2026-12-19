@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import { DatePipe, LowerCasePipe, UpperCasePipe } from '@angular/common';
 
@@ -30,7 +30,6 @@ interface Car {
     FieldRangePipe,
     SentenceCasePipe,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly value12345 = signal(12345);

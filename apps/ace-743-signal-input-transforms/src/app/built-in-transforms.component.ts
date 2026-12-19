@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   booleanAttribute,
   input,
@@ -15,7 +14,6 @@ import {
     <br />
     Number: {{ numberValue() }}
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BuiltInTransformsComponent {
   public readonly explanation = input.required<string>();

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -10,7 +10,6 @@ import { EmployeeService } from '../employees.service';
   selector: 'app-employee-dashboard',
   templateUrl: './employee-dashboard.component.html',
   imports: [EmployeeFilterComponent, EmployeeListComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeDashboardComponent {
   private readonly employeeService = inject(EmployeeService);

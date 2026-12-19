@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  input,
-  output,
-} from '@angular/core';
+import { Component, input, output } from '@angular/core';
 // import { FormControl } from '@angular/forms';
 
 import { EmployeeDisplayComponent } from '../employee-display/employee-display.component';
@@ -14,7 +9,6 @@ import { Employee } from '../employee-loader.service';
   templateUrl: './employee-explorer.component.html',
   styleUrl: './employee-explorer.component.scss',
   imports: [EmployeeDisplayComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeExplorerComponent {
   // Note that this one isn't required -- the default value is used in

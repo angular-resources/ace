@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import {
   InfoWrapperChildrenComponent,
@@ -14,6 +14,5 @@ import { WarningWrapperComponent } from './warning-wrapper.component';
     InfoWrapperComponent,
     InfoWrapperChildrenComponent,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

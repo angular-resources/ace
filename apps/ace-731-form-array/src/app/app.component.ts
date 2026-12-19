@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import {
   FormArray,
@@ -35,7 +30,6 @@ type PizzaFormGroup = FormGroup<{
     FormSelectComponent,
     FormToppingsComponent,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly fb = inject(NonNullableFormBuilder);

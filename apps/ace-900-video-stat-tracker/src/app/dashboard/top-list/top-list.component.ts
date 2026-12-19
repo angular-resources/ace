@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  input,
-  output,
-} from '@angular/core';
+import { Component, input, output } from '@angular/core';
 
 import { Video } from '../dashboard.types';
 
@@ -13,7 +8,6 @@ import { Video } from '../dashboard.types';
   selector: 'vst-top-list',
   templateUrl: './top-list.component.html',
   styleUrl: './top-list.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TopListComponent {
   public readonly topList = input.required<Video[]>();

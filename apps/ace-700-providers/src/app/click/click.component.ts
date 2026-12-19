@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -12,7 +12,6 @@ import { ClickService } from '../click.service';
   `,
   styleUrl: './click.component.scss',
   imports: [AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ClickComponent {
   private readonly service = inject(ClickService);

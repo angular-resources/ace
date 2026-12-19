@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-second',
@@ -13,6 +13,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       border: 3px solid var(--ace-category-2-color);
     }
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class SecondComponent {}

@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  signal,
-} from '@angular/core';
+import { Component, inject, input, signal } from '@angular/core';
 import { toObservable } from '@angular/core/rxjs-interop';
 
 import { AsyncPipe } from '@angular/common';
@@ -23,7 +17,6 @@ import { ConstellationLoader } from './constellation-loader.service';
   imports: [AsyncPipe, RouterLink, RouterLinkActive],
   styleUrl: '../constellation-viewer-shared-template.component.scss',
   templateUrl: '../constellation-viewer-shared-template.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class ConstellationViewerComponent {
   public readonly id = input<string | undefined>();

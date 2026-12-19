@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import { Task } from '../types';
 
@@ -14,7 +14,6 @@ import { WorkTaskListComponent } from './work-task-list/work-task-list.component
   selector: 'app-dont',
   templateUrl: './dont.component.html',
   imports: [WorkTaskListComponent, HomeTaskListComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class DontComponent {
   private readonly doneWork = signal<Task[]>([

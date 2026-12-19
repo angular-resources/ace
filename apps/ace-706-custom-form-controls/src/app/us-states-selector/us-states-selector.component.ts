@@ -1,11 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any
 -- CVA uses `any`: https://github.com/angular/angular/issues/45968
 */
-import {
-  ChangeDetectionStrategy,
-  Component,
-  OnDestroy,
-} from '@angular/core';
+import { Component, OnDestroy } from '@angular/core';
 
 import {
   NG_VALUE_ACCESSOR,
@@ -27,7 +23,6 @@ import { UsStates, usStates } from './us-states';
     },
   ],
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class UsStatesSelectorComponent
   implements ControlValueAccessor, OnDestroy

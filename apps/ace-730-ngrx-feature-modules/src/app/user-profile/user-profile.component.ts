@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import {
@@ -19,7 +19,6 @@ import { UserProfile } from './user-profile.types';
   selector: 'app-user-profile',
   templateUrl: './user-profile.component.html',
   imports: [ReactiveFormsModule, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class UserProfileComponent {
   private readonly store = inject(Store);

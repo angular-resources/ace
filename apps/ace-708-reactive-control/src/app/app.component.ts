@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import {
   FormControl,
@@ -10,7 +10,6 @@ import {
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly name = new FormControl('', Validators.required);

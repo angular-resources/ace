@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { RouterLink } from '@angular/router';
 
@@ -12,6 +12,5 @@ import { RouterLink } from '@angular/router';
     </article>
   `,
   imports: [RouterLink],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ForbiddenComponent {}

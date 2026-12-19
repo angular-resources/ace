@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  input,
-  output,
-} from '@angular/core';
+import { Component, input, output } from '@angular/core';
 
 import { Employee } from '../employee';
 
@@ -11,7 +6,6 @@ import { Employee } from '../employee';
   selector: 'app-employee-list-table-view',
   templateUrl: './employee-list-table-view.component.html',
   styleUrl: './employee-list-table-view.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeListTableViewComponent {
   public readonly list = input.required<Employee[]>();

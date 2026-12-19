@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  effect,
-  inject,
-} from '@angular/core';
+import { Component, effect, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
@@ -15,7 +10,6 @@ import { debounceTime, distinctUntilChanged, startWith } from 'rxjs';
   selector: 'app-employee-filter',
   templateUrl: './employee-filter.component.html',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeFilterComponent {
   private readonly router = inject(Router);

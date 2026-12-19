@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import { AsyncPipe, JsonPipe } from '@angular/common';
 
@@ -15,7 +10,6 @@ import { CompanyLoader } from './company-loader.service';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [AsyncPipe, JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly company = inject(CompanyLoader)

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import {
   NonNullableFormBuilder,
@@ -11,7 +11,6 @@ import { FormDeactivateCheck } from './form-deactivate.guard';
   selector: 'app-big-form',
   templateUrl: './big-form.component.html',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BigFormComponent implements FormDeactivateCheck {
   private readonly bigFormGroup = inject(NonNullableFormBuilder).group({

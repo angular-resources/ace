@@ -2,7 +2,6 @@
 -- This is an example of legacy code
 */
 import {
-  ChangeDetectionStrategy,
   Component,
   Input,
   booleanAttribute,
@@ -18,7 +17,6 @@ import {
     <br />
     Number: {{ numberValue }}
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BuiltInTransformsComponent {
   @Input({ required: true }) explanation!: string;

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import {
   AnnouncementComponent,
@@ -45,7 +45,6 @@ function sampleAnnouncements() {
     AnnouncementComponent,
     AnnouncementComponentChildrenComponent,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly announcements = signal<Announcement[]>(

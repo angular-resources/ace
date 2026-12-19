@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import {
@@ -15,7 +15,6 @@ import { selectUserName } from './user-profile/user-profile.selectors';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [RouterLinkActive, RouterLink, RouterOutlet, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly userName = inject(Store).select(selectUserName);

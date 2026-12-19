@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { ReactiveFormsModule } from '@angular/forms';
 
@@ -12,7 +12,6 @@ import { DashboardService } from '../dashboard.service';
   templateUrl: './views-filter.component.html',
   styleUrl: './views-filter.component.scss',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ViewsFilterComponent {
   private readonly filterFormGroup = inject(DashboardService).filterForm;

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
@@ -15,7 +15,6 @@ interface Person {
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private showData = true;

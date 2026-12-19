@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { JsonPipe } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
@@ -19,7 +19,6 @@ import {
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [ReactiveFormsModule, JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly inputFormGroup = inject(NonNullableFormBuilder).group({

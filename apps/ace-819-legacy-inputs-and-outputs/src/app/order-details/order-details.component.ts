@@ -1,7 +1,7 @@
 /* eslint-disable @angular-eslint/prefer-signals, @typescript-eslint/explicit-member-accessibility
 -- This is an example of legacy code
 */
-import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 import { Order } from '../api-types';
 import { OrderHeaderComponent } from '../order-header/order-header.component';
@@ -11,7 +11,6 @@ import { OrderItemsComponent } from '../order-items/order-items.component';
   selector: 'app-order-details',
   templateUrl: './order-details.component.html',
   imports: [OrderHeaderComponent, OrderItemsComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrderDetailsComponent {
   @Input({

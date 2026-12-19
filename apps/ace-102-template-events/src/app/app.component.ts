@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 const schedule: Record<string, string> = {
   M: '9:00 - 5:00',
@@ -11,7 +11,6 @@ const schedule: Record<string, string> = {
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly name = signal('John Doe');

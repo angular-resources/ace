@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import {
   RouterLink,
@@ -23,6 +23,5 @@ import {
     <router-outlet />
   `,
   imports: [RouterLinkActive, RouterLink, RouterOutlet],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeesDashboardComponent {}

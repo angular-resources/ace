@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-warning-wrapper',
@@ -9,6 +9,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       <ng-content select="[body]" />
     </article>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class WarningWrapperComponent {}

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { AxleSelectorComponent } from '../axle-selector/axle-selector.component';
 import { CarStateService } from '../car-state.service';
@@ -14,6 +14,5 @@ import { WheelSelectorComponent } from '../wheel-selector/wheel-selector.compone
     WheelSelectorComponent,
     ValidityDisplayComponent,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CarOrderComponent {}

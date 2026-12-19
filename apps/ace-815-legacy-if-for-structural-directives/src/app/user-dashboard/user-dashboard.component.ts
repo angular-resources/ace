@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-deprecated, @typescript-eslint/no-restricted-imports
 -- This is an example of legacy code
 */
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { NgFor, NgIf } from '@angular/common';
 
@@ -27,7 +27,6 @@ const todoList = [
   selector: 'app-user-dashboard',
   templateUrl: './user-dashboard.component.html',
   imports: [NgIf, NgFor],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class UserDashboardComponent {
   private showProfile = true;

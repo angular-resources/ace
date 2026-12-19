@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, inject } from '@angular/core';
 
 import { HttpClient } from '@angular/common/http';
 
@@ -28,7 +23,6 @@ interface ISwapiStarShipResponse {
       }
     </ul>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private starships: { name: string }[] = [];

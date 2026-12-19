@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-some-name',
@@ -8,6 +8,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       This is another example component.
     </article>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NameComponent {}

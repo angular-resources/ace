@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import { EmployeeGridComponent } from './employee-grid.component';
 import { EmployeeListComponent } from './employee-list.component';
@@ -59,7 +59,6 @@ const employees: Employee[] = [
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [EmployeeListComponent, EmployeeGridComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly showList = signal(true);

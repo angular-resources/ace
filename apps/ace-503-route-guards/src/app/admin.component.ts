@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-admin-component',
@@ -8,6 +8,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       Welcome, Authorized User!
     </article>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AdminComponent {}

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { EmployeesComponent } from './employees/employees.component';
 
@@ -6,6 +6,5 @@ import { EmployeesComponent } from './employees/employees.component';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [EmployeesComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

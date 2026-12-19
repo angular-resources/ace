@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-info-wrapper',
@@ -16,13 +16,11 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       </article>
     </article>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class InfoWrapperComponent {}
 
 @Component({
   selector: 'app-info-wrapper-heading, app-info-wrapper-content',
   template: `<ng-content />`,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class InfoWrapperChildrenComponent {}

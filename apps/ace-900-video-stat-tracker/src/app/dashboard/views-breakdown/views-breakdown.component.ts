@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -11,7 +11,6 @@ import { GraphService } from './graph.service';
   templateUrl: './views-breakdown.component.html',
   styleUrl: './views-breakdown.component.scss',
   imports: [FilterStateDisplayComponent, BarChartComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ViewsBreakdownComponent {
   private readonly graphData = inject(GraphService).graphData;

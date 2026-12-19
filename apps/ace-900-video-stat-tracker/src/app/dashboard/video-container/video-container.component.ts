@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 
 import { DomSanitizer, SafeUrl } from '@angular/platform-browser';
 
@@ -16,7 +10,6 @@ const URLPREFIX = 'https://www.youtube-nocookie.com/embed/';
   selector: 'vst-video-container',
   templateUrl: './video-container.component.html',
   styleUrl: './video-container.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class VideoContainerComponent {
   public readonly currentVideo = input.required<Video | undefined>();

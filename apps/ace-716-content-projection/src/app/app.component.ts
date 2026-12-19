@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { ContentWrapperComponent } from './content-wrapper.component';
 
@@ -17,6 +17,5 @@ import { ContentWrapperComponent } from './content-wrapper.component';
     </app-content-wrapper>
   `,
   imports: [ContentWrapperComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}
