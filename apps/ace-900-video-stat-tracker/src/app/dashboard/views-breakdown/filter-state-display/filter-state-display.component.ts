@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { DatePipe } from '@angular/common';
 
@@ -9,7 +9,6 @@ import { DashboardService } from '../../dashboard.service';
   templateUrl: './filter-state-display.component.html',
   styleUrl: './filter-state-display.component.scss',
   imports: [DatePipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FilterStateDisplayComponent {
   private readonly filterForm = inject(DashboardService).filterForm;

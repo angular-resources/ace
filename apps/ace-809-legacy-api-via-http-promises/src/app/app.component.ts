@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, inject } from '@angular/core';
 
 import { JsonPipe } from '@angular/common';
 
@@ -13,7 +8,6 @@ import { FilmMeta, StarshipApiService } from './starship-api.service';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private starships: FilmMeta[] = [];

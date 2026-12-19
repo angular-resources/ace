@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -14,7 +14,6 @@ import { AppState, emptyCart, pickApples, pickBerry } from './state';
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [CounterDisplayComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   // We will learn a better way (that doesn't violate linting) in a

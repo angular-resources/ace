@@ -5,20 +5,13 @@
    @typescript-eslint/explicit-member-accessibility
 -- This is an example of legacy code
 */
-import {
-  ChangeDetectionStrategy,
-  Component,
-  EventEmitter,
-  Input,
-  Output,
-} from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 
 import { Order } from '../api-types';
 
 @Component({
   selector: 'app-order-list',
   templateUrl: './order-list.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrderListComponent {
   @Input({ required: true }) orders!: Order[];

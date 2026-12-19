@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  signal,
-} from '@angular/core';
+import { Component, inject, input, signal } from '@angular/core';
 
 import { Router, RouterLink } from '@angular/router';
 
@@ -15,7 +9,6 @@ import { Employee, TableOptions } from '../employees.service';
   selector: 'app-employee-list',
   templateUrl: './employee-list.component.html',
   imports: [EmployeeListHeaderComponent, RouterLink],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeListComponent {
   public readonly employees = input.required<Employee[]>();

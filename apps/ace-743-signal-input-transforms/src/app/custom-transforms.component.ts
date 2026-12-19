@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-custom-transforms',
@@ -7,7 +7,6 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
     <br />
     Upper: {{ upperStringInline() }}
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CustomTransformsComponent {
   public readonly upperStringInline = input.required({

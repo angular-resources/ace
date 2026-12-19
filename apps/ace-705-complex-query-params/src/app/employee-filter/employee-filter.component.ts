@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   OnDestroy,
   effect,
@@ -16,7 +15,6 @@ import { debounceTime, distinctUntilChanged } from 'rxjs';
   selector: 'app-employee-filter',
   templateUrl: './employee-filter.component.html',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeFilterComponent implements OnDestroy {
   public readonly filterTerm = input.required<string | undefined>();

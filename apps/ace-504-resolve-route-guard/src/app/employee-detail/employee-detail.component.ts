@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -9,7 +9,6 @@ import { map } from 'rxjs';
   selector: 'app-employee-detail',
   templateUrl: './employee-detail.component.html',
   imports: [RouterLink, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeDetailComponent {
   private readonly employee = inject(ActivatedRoute).data.pipe(

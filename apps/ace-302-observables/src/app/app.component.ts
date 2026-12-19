@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  OnDestroy,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, OnDestroy, inject, signal } from '@angular/core';
 
 import {
   Employee,
@@ -14,7 +8,6 @@ import {
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent implements OnDestroy {
   private readonly employees = signal<Employee[]>([]);

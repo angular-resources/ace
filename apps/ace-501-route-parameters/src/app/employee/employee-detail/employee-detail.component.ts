@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -11,7 +11,6 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
   selector: 'app-employee-detail',
   templateUrl: './employee-detail.component.html',
   imports: [RouterLink, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeDetailComponent {
   private readonly employee: Observable<Employee>;

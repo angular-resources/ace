@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 
 import {
   FormArray,
@@ -17,7 +12,6 @@ import {
   templateUrl: './form-toppings.component.html',
   styleUrl: './form-toppings.component.scss',
   imports: [ReactiveFormsModule],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FormToppingsComponent {
   private readonly fb = inject(NonNullableFormBuilder);

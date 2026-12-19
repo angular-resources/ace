@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import { JsonPipe } from '@angular/common';
 import {
@@ -17,7 +12,6 @@ import {
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [ReactiveFormsModule, JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   // Consider using NonNullableFormBuilder if you never set or want to

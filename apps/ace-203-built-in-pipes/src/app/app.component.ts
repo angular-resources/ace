@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import {
   CurrencyPipe,
@@ -32,7 +32,6 @@ const salesData = [
     CurrencyPipe,
     DatePipe,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly reportDate = signal(new Date('Dec 25, 2058'));

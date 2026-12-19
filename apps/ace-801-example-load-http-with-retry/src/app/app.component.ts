@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -20,7 +20,6 @@ import {
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [EmployeeListComponent, EmployeeDisplayComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly selectedEmployee: Observable<Employee | undefined>;

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { BorderDirective } from './border.directive';
 import { HighlightDirective } from './highlight.directive';
@@ -13,7 +13,6 @@ import { HighlightDirective } from './highlight.directive';
     </p>
   `,
   hostDirectives: [HighlightDirective, BorderDirective],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HighlightAndBorderDiComponent {
   private readonly highlight = inject(HighlightDirective);

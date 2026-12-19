@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  Signal,
-  inject,
-} from '@angular/core';
+import { Component, Signal, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 
 import { ActivatedRoute } from '@angular/router';
@@ -25,7 +20,6 @@ import { EmployeeLoaderService } from '../employee-loader.service';
     EmployeeListComponent,
     EmployeeDetailComponent,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeViewerComponent {
   private readonly filteredList: Signal<Employee[]>;

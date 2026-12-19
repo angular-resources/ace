@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { OrderManagerComponent } from './order-manager/order-manager.component';
 
@@ -6,6 +6,5 @@ import { OrderManagerComponent } from './order-manager/order-manager.component';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [OrderManagerComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

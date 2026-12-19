@@ -1,9 +1,8 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-order-header',
   templateUrl: './order-header.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrderHeaderComponent {
   public readonly customer = input.required<string>({

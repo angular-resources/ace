@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { Store } from '@ngrx/store';
 
@@ -14,7 +14,6 @@ import {
   selector: 'app-work-task-list',
   templateUrl: './work-task-list.component.html',
   imports: [TodoListComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class WorkTaskListComponent {
   private readonly store = inject(Store);

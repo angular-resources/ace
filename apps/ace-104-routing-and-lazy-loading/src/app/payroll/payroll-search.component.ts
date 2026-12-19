@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { SearchBoxComponent } from '../search/search-box.component';
 
@@ -12,6 +12,5 @@ import { SearchBoxComponent } from '../search/search-box.component';
     </article>
   `,
   imports: [SearchBoxComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class PayrollSearchComponent {}

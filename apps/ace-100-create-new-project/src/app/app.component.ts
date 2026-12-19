@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
@@ -9,6 +9,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       set up your own project.
     </p>
   `,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

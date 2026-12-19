@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   Signal,
   computed,
@@ -26,7 +25,6 @@ import { EmployeeLoaderService } from '../employee-loader.service';
     EmployeeDetailComponent,
     ReactiveFormsModule,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeListComponent {
   // We make sure that the sort options will always have a value

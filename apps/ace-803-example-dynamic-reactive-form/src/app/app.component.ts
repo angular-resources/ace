@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import { JsonPipe } from '@angular/common';
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
@@ -16,7 +11,6 @@ import { SchemaFormUtils } from './schema-form-utils';
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [ReactiveFormsModule, JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   // This could be loaded from an external source.

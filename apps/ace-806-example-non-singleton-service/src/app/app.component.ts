@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import { CarOrderComponent } from './car-order/car-order.component';
 
@@ -13,7 +13,7 @@ interface Car {
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   imports: [CarOrderComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
+
   // providers: [CarStateService],
 })
 export class AppComponent {

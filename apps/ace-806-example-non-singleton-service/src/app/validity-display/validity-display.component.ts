@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -10,7 +10,6 @@ import { CarStateService } from '../car-state.service';
   selector: 'app-validity-display',
   templateUrl: './validity-display.component.html',
   imports: [AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ValidityDisplayComponent {
   private readonly ok: Observable<boolean>;

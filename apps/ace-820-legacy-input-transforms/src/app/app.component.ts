@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { BuiltInTransformsComponent } from './built-in-transforms.component';
 import { CustomTransformsComponent } from './custom-transforms.component';
@@ -8,6 +8,5 @@ import { CustomTransformsComponent } from './custom-transforms.component';
   imports: [BuiltInTransformsComponent, CustomTransformsComponent],
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { JsonPipe } from '@angular/common';
 import {
@@ -14,7 +14,6 @@ import { fiveValidator, matchingPasswordValidator } from './validators';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [ReactiveFormsModule, JsonPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly loginFormGroup = inject(NonNullableFormBuilder).group(

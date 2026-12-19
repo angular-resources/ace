@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 import { CurrencyPipe, DatePipe } from '@angular/common';
 
@@ -8,7 +8,6 @@ import { upcomingSessions } from './sessions';
   selector: 'app-root',
   templateUrl: './app.component.html',
   imports: [CurrencyPipe, DatePipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
   private readonly sessions = signal(upcomingSessions);

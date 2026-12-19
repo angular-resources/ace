@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -20,7 +20,6 @@ import { ViewsFilterComponent } from './views-filter/views-filter.component';
     ViewsFilterComponent,
     AsyncPipe,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class DashboardComponent {
   private readonly ds = inject(DashboardService);

@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  input,
-  output,
-} from '@angular/core';
+import { Component, input, output } from '@angular/core';
 
 import { TodoListComponent } from '../../todo-list/todo-list.component';
 import { Task, TaskToggle } from '../../types';
@@ -15,7 +10,6 @@ import { Task, TaskToggle } from '../../types';
   selector: 'app-home-task-list',
   templateUrl: './home-task-list.component.html',
   imports: [TodoListComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomeTaskListComponent {
   public readonly done = input.required<Task[]>();

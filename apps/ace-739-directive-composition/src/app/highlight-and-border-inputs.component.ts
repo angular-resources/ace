@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { BorderDirective } from './border.directive';
 import { HighlightDirective } from './highlight.directive';
@@ -22,6 +22,5 @@ import { HighlightDirective } from './highlight.directive';
       inputs: ['color: border'],
     },
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HighlightAndBorderInputsComponent {}

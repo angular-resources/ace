@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { FirstComponent } from './first.component';
 import { SecondComponent } from './second.component';
@@ -15,6 +15,5 @@ import { ThirdComponent } from './third.component';
     </div>
   `,
   imports: [FirstComponent, SecondComponent, ThirdComponent],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {}

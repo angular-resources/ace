@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -11,7 +11,6 @@ import { CarStateService, wheelTypes } from '../car-state.service';
   templateUrl: './wheel-selector.component.html',
   styleUrl: './wheel-selector.component.scss',
   imports: [AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class WheelSelectorComponent {
   private readonly carStateService = inject(CarStateService);

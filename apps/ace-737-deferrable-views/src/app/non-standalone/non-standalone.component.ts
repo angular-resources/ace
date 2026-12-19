@@ -1,5 +1,5 @@
 /* eslint-disable @angular-eslint/prefer-standalone */
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-non-standalone',
@@ -10,6 +10,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
     </p>
   `,
   standalone: false,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NonStandaloneComponent {}

@@ -1,5 +1,5 @@
 /* eslint-disable @angular-eslint/prefer-on-push-component-change-detection
--- This older unit testing example assumes zone.js and Default CDS
+-- This older unit testing example assumes zone.js and Eager CDS
 */
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 

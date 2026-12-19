@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -11,7 +11,6 @@ import { HomeTaskListService } from './home-task-list.service';
   selector: 'app-home-task-list',
   templateUrl: './home-task-list.component.html',
   imports: [ToDoListComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomeTaskListComponent {
   private readonly homeTaskListService = inject(HomeTaskListService);

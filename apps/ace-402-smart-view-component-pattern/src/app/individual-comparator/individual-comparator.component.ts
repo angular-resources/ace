@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -16,7 +16,6 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
     EmployeeExplorerComponent,
     AsyncPipe,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class IndividualComparatorComponent {
   private readonly el = inject(EmployeeLoader);

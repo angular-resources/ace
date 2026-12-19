@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 
@@ -11,7 +11,6 @@ import * as EmployeesSelectors from '../employees.selectors';
   selector: 'app-current-employees',
   templateUrl: './current-employees.component.html',
   imports: [EmployeeDisplayComponent, AsyncPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class CurrentEmployeesComponent {
   private readonly employeeList = inject(Store).select(

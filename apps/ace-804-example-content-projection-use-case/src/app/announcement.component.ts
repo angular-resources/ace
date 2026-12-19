@@ -1,9 +1,8 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-announcement-card',
   templateUrl: './announcement.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AnnouncementComponent {}
 
@@ -11,6 +10,5 @@ export class AnnouncementComponent {}
   selector:
     'app-announcement-title, app-announcement-image, app-announcement-description',
   template: `<ng-content />`,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AnnouncementComponentChildrenComponent {}

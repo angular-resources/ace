@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { AsyncPipe } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
@@ -21,7 +21,6 @@ import { EmployeeLoaderService } from '../employee-loader.service';
     EmployeeDetailComponent,
     AsyncPipe,
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeViewerComponent {
   private readonly filteredList: Observable<Employee[]>;

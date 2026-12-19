@@ -1,5 +1,5 @@
 /* eslint-disable @angular-eslint/prefer-standalone */
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import { ActivatedRoute } from '@angular/router';
 
@@ -11,7 +11,6 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
   selector: 'app-employee-detail',
   templateUrl: './employee-detail.component.html',
   standalone: false,
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeDetailComponent {
   private readonly employee: Observable<Employee>;
