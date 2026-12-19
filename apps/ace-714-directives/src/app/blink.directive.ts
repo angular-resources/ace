@@ -17,7 +17,7 @@ import { Subscription, interval, map } from 'rxjs';
   },
 })
 export class BlinkDirective implements OnDestroy, OnInit {
-  protected readonly viz = signal('visible');
+  private readonly viz = signal('visible');
 
   public readonly speed = input(500, { transform: numberAttribute });
 

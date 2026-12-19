@@ -11,10 +11,10 @@ import { OrderListComponent } from '../order-list/order-list.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrderManagerComponent {
-  protected readonly orderList = signal(mockData);
-  protected readonly selectedOrder = signal<Order | undefined>(undefined);
+  private readonly orderList = signal(mockData);
+  private readonly selectedOrder = signal<Order | undefined>(undefined);
 
-  protected setOrder(order: Order) {
+  private setOrder(order: Order) {
     this.selectedOrder.set(order);
   }
 }

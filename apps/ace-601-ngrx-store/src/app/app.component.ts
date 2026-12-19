@@ -25,30 +25,28 @@ export class AppComponent {
 
   /* eslint-disable @ngrx/prefer-selector-in-select */
 
-  protected readonly berry = this.store.select(
+  private readonly berry = this.store.select(
     myAppState => myAppState.berryCounter,
   );
 
-  protected readonly apple = this.store.select(
-    state => state.appleCounter,
-  );
+  private readonly apple = this.store.select(state => state.appleCounter);
 
   /* eslint-enable @ngrx/prefer-selector-in-select */
 
   // Internally, store.select uses RxJS that looks like this:
-  protected readonly total = this.store.pipe(
+  private readonly total = this.store.pipe(
     map(s => s.berryCounter + s.appleCounter),
   );
 
-  protected pickBerry() {
+  private pickBerry() {
     this.store.dispatch(pickBerry());
   }
 
-  protected pickApple(count: number) {
+  private pickApple(count: number) {
     this.store.dispatch(pickApples({ count }));
   }
 
-  protected empty() {
+  private empty() {
     this.store.dispatch(emptyCart());
   }
 }

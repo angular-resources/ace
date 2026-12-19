@@ -15,5 +15,5 @@ import { DashboardService } from '../dashboard.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ViewsFilterComponent {
-  protected readonly filterFormGroup = inject(DashboardService).filterForm;
+  private readonly filterFormGroup = inject(DashboardService).filterForm;
 }

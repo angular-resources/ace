@@ -32,10 +32,10 @@ import { UsStates, usStates } from './us-states';
 export class UsStatesSelectorComponent
   implements ControlValueAccessor, OnDestroy
 {
-  protected usStates: UsStates[] = usStates;
-  protected readonly selectedState = new FormControl();
-  protected onChange: any;
-  protected onTouched: any;
+  private usStates: UsStates[] = usStates;
+  private readonly selectedState = new FormControl();
+  private onChange: any;
+  private onTouched: any;
 
   // When data in the inner form control changes, update the outside form control.
   private readonly sub = this.selectedState.valueChanges.subscribe(

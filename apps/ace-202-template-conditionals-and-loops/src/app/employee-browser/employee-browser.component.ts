@@ -41,6 +41,6 @@ const employees = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeBrowserComponent {
-  protected readonly showInactiveRoles = signal(true);
-  protected readonly employeeList = signal(employees);
+  private readonly showInactiveRoles = signal(true);
+  private readonly employeeList = signal(employees);
 }

@@ -13,10 +13,10 @@ import { WorkTaskStore } from '../../work-tasks.state';
 export class WorkTaskListComponent {
   private readonly store = inject(WorkTaskStore);
 
-  protected readonly done = this.store.doneWork;
-  protected readonly todo = this.store.todoWork;
+  private readonly done = this.store.doneWork;
+  private readonly todo = this.store.todoWork;
 
-  protected workTask(task: Task, complete: boolean) {
+  private workTask(task: Task, complete: boolean) {
     this.store.setWorkState(task, complete);
   }
 }

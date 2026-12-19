@@ -14,7 +14,7 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeDetailComponent {
-  protected readonly employee: Observable<Employee>;
+  private readonly employee: Observable<Employee>;
 
   constructor() {
     const route = inject(ActivatedRoute);

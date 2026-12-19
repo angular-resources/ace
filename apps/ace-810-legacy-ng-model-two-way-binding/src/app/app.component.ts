@@ -10,5 +10,5 @@ import { FormsModule } from '@angular/forms';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected name = 'John';
+  private name = 'John';
 }

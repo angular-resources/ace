@@ -25,10 +25,10 @@ import { ViewsFilterComponent } from './views-filter/views-filter.component';
 export default class DashboardComponent {
   private readonly ds = inject(DashboardService);
 
-  protected readonly videoList = this.ds.videoList;
-  protected readonly selectedVideo = this.ds.currentVideo;
+  private readonly videoList = this.ds.videoList;
+  private readonly selectedVideo = this.ds.currentVideo;
 
-  protected videoChanged(video: Video) {
+  private videoChanged(video: Video) {
     this.ds.updateVideo(video);
   }
 }

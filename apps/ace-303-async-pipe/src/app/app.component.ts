@@ -11,7 +11,7 @@ import { EmployeeLoaderService } from './employee-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly employees$ = inject(
+  private readonly employees$ = inject(
     EmployeeLoaderService,
   ).loadEmployees();
 }

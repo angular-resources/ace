@@ -48,7 +48,7 @@ export class NotificationManagerComponent {
     );
   }
 
-  protected completeAll() {
+  private completeAll() {
     this.store.dispatch(globalActions.completeAll());
   }
 }

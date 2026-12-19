@@ -24,14 +24,14 @@ import {
 export class WorkTaskListComponent {
   private readonly store = inject(Store);
 
-  protected readonly done = this.store.select(selectDoneWork);
-  protected readonly todo = this.store.select(selectTodoWork);
+  private readonly done = this.store.select(selectDoneWork);
+  private readonly todo = this.store.select(selectTodoWork);
 
-  protected taskCompleted(task: Task) {
+  private taskCompleted(task: Task) {
     this.store.dispatch(workTaskActions.taskCompleted({ task }));
   }
 
-  protected taskReset(task: Task) {
+  private taskReset(task: Task) {
     this.store.dispatch(workTaskActions.taskReset({ task }));
   }
 }

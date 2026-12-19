@@ -27,7 +27,7 @@ export class OrderListComponent {
 
   // -------- external API above, internal implementation below
 
-  protected pickOrder(order: Order) {
+  private pickOrder(order: Order) {
     this.selectOrder.emit(order);
   }
 }

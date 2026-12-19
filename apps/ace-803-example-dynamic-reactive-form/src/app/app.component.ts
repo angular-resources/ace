@@ -20,20 +20,20 @@ import { SchemaFormUtils } from './schema-form-utils';
 })
 export class AppComponent {
   // This could be loaded from an external source.
-  protected readonly schema = signal(exampleSchema);
+  private readonly schema = signal(exampleSchema);
 
-  protected readonly dynamicFormGroup = inject(FormBuilder).group(
+  private readonly dynamicFormGroup = inject(FormBuilder).group(
     SchemaFormUtils.createControlsConfigFromSchema(this.schema()),
   );
 
   // Make it easier to get to the form controls from the template.
-  protected readonly controls = this.dynamicFormGroup.controls;
+  private readonly controls = this.dynamicFormGroup.controls;
 
-  protected onSubmit(): void {
+  private onSubmit(): void {
     console.log('Form Submitted', this.dynamicFormGroup.value);
   }
 
-  protected logTheForm(): void {
+  private logTheForm(): void {
     console.log('form: ', this.dynamicFormGroup);
   }
 }

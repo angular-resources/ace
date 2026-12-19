@@ -17,7 +17,7 @@ import { WorkTaskListComponent } from './work-task-list/work-task-list.component
 export class NotificationManagerComponent {
   private readonly store = inject(Store);
 
-  protected completeAll() {
+  private completeAll() {
     this.store.dispatch(generalActions.completeAll());
   }
 }

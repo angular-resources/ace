@@ -17,9 +17,9 @@ import { ClickService } from '../click.service';
 export class ClickComponent {
   private readonly service = inject(ClickService);
 
-  protected readonly totalClicks = this.service.clickCount;
+  private readonly totalClicks = this.service.clickCount;
 
-  protected increment() {
+  private increment() {
     this.service.increment().catch(err => console.log(err));
   }
 }

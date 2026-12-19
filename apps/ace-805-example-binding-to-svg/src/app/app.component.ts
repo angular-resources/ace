@@ -25,9 +25,9 @@ export class AppComponent {
 
   private readonly svgElement = viewChild.required<ElementRef>('svgEle');
 
-  protected readonly peopleNodes = this.graphService.people;
+  private readonly peopleNodes = this.graphService.people;
 
-  protected readonly relationshipNodesForRendering = computed(
+  private readonly relationshipNodesForRendering = computed(
     () =>
       this.graphService.relationships() as {
         source: Person;

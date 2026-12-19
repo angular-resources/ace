@@ -16,7 +16,7 @@ import { FilmMeta, StarshipApiService } from './starship-api.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected starships: FilmMeta[] = [];
+  private starships: FilmMeta[] = [];
 
   private cdr = inject(ChangeDetectorRef);
 

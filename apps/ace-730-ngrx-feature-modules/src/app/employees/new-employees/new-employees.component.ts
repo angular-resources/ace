@@ -18,11 +18,11 @@ import * as EmployeesSelectors from '../employees.selectors';
 export default class NewEmployeesComponent {
   private readonly store = inject(Store);
 
-  protected readonly newEmpList = this.store.select(
+  private readonly newEmpList = this.store.select(
     EmployeesSelectors.selectNewEmployees,
   );
 
-  protected ack(employee: Employee) {
+  private ack(employee: Employee) {
     this.store.dispatch(employeesActions.ackEmployee({ employee }));
   }
 }

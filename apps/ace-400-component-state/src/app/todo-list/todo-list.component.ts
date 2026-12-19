@@ -18,7 +18,7 @@ export class TodoListComponent {
 
   public readonly toggleTask = output<Task>();
 
-  protected toggle(task: Task) {
+  private toggle(task: Task) {
     this.toggleTask.emit(task);
   }
 }

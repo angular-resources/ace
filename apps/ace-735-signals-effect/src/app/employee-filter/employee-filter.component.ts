@@ -20,7 +20,7 @@ import { debounceTime, distinctUntilChanged, startWith } from 'rxjs';
 export class EmployeeFilterComponent {
   private readonly router = inject(Router);
 
-  protected readonly employeeFilter: FormControl<string | null>;
+  private readonly employeeFilter: FormControl<string | null>;
 
   constructor() {
     const route = inject(ActivatedRoute);

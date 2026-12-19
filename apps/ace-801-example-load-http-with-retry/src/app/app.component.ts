@@ -23,11 +23,11 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly selectedEmployee: Observable<Employee | undefined>;
-  protected readonly status: Observable<string>;
-  protected readonly selectedEmployeeId = new Subject<number>();
-  protected readonly employees: Observable<Employee[]>;
-  protected readonly showEmployeeDetails: Observable<boolean>;
+  private readonly selectedEmployee: Observable<Employee | undefined>;
+  private readonly status: Observable<string>;
+  private readonly selectedEmployeeId = new Subject<number>();
+  private readonly employees: Observable<Employee[]>;
+  private readonly showEmployeeDetails: Observable<boolean>;
 
   constructor() {
     const employeeLoader = inject(EmployeeLoader);

@@ -21,19 +21,19 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
 export default class IndividualComparatorComponent {
   private readonly el = inject(EmployeeLoader);
 
-  protected readonly employeeList = this.el.getAllEmployees().pipe(
+  private readonly employeeList = this.el.getAllEmployees().pipe(
     tap(list => {
       this.comparedEmployees = [list[0], list[1]];
     }),
   );
 
-  protected comparedEmployees: Employee[] = [];
+  private comparedEmployees: Employee[] = [];
 
-  protected updateComparison(emp: Employee) {
+  private updateComparison(emp: Employee) {
     this.comparedEmployees = [this.comparedEmployees[0], emp];
   }
 
-  protected reverseComparison() {
+  private reverseComparison() {
     this.comparedEmployees = [
       this.comparedEmployees[1],
       this.comparedEmployees[0],

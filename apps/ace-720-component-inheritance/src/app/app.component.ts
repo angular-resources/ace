@@ -62,14 +62,14 @@ const employees: Employee[] = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly showList = signal(true);
-  protected readonly myEmployees = signal(employees);
+  private readonly showList = signal(true);
+  private readonly myEmployees = signal(employees);
 
-  protected toggleView() {
+  private toggleView() {
     this.showList.update(s => !s);
   }
 
-  protected logEmployee(employee: Employee) {
+  private logEmployee(employee: Employee) {
     console.log(employee);
   }
 }

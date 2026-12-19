@@ -12,14 +12,14 @@ import { NgSwitch, NgSwitchCase, NgSwitchDefault } from '@angular/common';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected n = 0;
-  protected food = 'apple';
+  private n = 0;
+  private food = 'apple';
 
-  protected increment() {
+  private increment() {
     this.n++;
   }
 
-  protected results() {
+  private results() {
     if (this.n > 1 && this.n < 5) {
       return this.n;
     }

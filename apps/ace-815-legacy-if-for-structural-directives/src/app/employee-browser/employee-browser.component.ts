@@ -32,6 +32,6 @@ const employees = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeBrowserComponent {
-  protected employeeList = employees;
-  protected showInactiveRoles = true;
+  private employeeList = employees;
+  private showInactiveRoles = true;
 }

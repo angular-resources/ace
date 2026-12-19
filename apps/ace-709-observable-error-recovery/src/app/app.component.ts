@@ -20,5 +20,5 @@ import { EmployeesService } from './employees.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly employees = inject(EmployeesService).pollEmployees();
+  private readonly employees = inject(EmployeesService).pollEmployees();
 }

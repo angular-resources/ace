@@ -9,7 +9,7 @@ import { Directive, model } from '@angular/core';
 export class HighlightDirective {
   public readonly color = model('var(--ace-highlight-color)');
 
-  protected getBackgroundColor() {
+  private getBackgroundColor() {
     return this.color();
   }
 }

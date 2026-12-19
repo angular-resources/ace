@@ -18,9 +18,9 @@ import { CompanyLoader } from './company-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly company = inject(CompanyLoader)
+  private readonly company = inject(CompanyLoader)
     .loadOneCompany()
     .pipe(shareReplay(1));
 
-  protected readonly showAgain = signal(false);
+  private readonly showAgain = signal(false);
 }

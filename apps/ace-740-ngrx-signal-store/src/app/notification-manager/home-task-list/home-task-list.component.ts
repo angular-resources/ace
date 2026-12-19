@@ -13,10 +13,10 @@ import { Task } from '../../types';
 export class HomeTaskListComponent {
   private readonly store = inject(HomeTaskStore);
 
-  protected readonly done = this.store.doneHome;
-  protected readonly todo = this.store.todoHome;
+  private readonly done = this.store.doneHome;
+  private readonly todo = this.store.todoHome;
 
-  protected homeTask(task: Task, complete: boolean) {
+  private homeTask(task: Task, complete: boolean) {
     this.store.setHomeState(task, complete);
   }
 }

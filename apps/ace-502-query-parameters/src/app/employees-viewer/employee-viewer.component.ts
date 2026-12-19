@@ -24,8 +24,8 @@ import { EmployeeLoaderService } from '../employee-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeViewerComponent {
-  protected readonly filteredList: Observable<Employee[]>;
-  protected readonly selectedEmployee: Observable<Employee | undefined>;
+  private readonly filteredList: Observable<Employee[]>;
+  private readonly selectedEmployee: Observable<Employee | undefined>;
 
   constructor() {
     const employeeLoader = inject(EmployeeLoaderService);

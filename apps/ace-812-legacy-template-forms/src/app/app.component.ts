@@ -11,10 +11,10 @@ import { FormsModule } from '@angular/forms';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly credentials = { login: '', password: '' };
+  private readonly credentials = { login: '', password: '' };
 
   // Event handler for form submit
-  protected onLogin(): void {
+  private onLogin(): void {
     console.log('Form Submitted', this.credentials);
   }
 }

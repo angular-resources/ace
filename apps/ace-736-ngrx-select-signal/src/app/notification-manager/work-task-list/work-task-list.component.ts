@@ -19,10 +19,10 @@ import {
 export class WorkTaskListComponent {
   private readonly store = inject(Store);
 
-  protected readonly done = this.store.selectSignal(selectDoneWork);
-  protected readonly todo = this.store.selectSignal(selectTodoWork);
+  private readonly done = this.store.selectSignal(selectDoneWork);
+  private readonly todo = this.store.selectSignal(selectTodoWork);
 
-  protected workTask(task: Task, complete: boolean) {
+  private workTask(task: Task, complete: boolean) {
     this.store.dispatch(workTaskActions.setWorkTask({ task, complete }));
   }
 }

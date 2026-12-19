@@ -20,7 +20,7 @@ export class TopListComponent {
   public readonly selectedVideo = input.required<Video | undefined>();
   public readonly videoChanged = output<Video>();
 
-  protected selectVideo(video: Video) {
+  private selectVideo(video: Video) {
     this.videoChanged.emit(video);
   }
 }

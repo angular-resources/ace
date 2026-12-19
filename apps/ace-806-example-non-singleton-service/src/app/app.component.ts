@@ -17,9 +17,9 @@ interface Car {
   // providers: [CarStateService],
 })
 export class AppComponent {
-  protected readonly cars = signal<Car[]>([]);
+  private readonly cars = signal<Car[]>([]);
 
-  protected addOne() {
+  private addOne() {
     this.cars.update(arr => [...arr, { id: arr.length + 1 }]);
   }
 }

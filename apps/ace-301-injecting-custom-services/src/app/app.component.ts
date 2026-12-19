@@ -17,8 +17,8 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent implements OnDestroy {
-  protected readonly employees = signal<Employee[]>([]);
-  protected readonly loading = signal(true);
+  private readonly employees = signal<Employee[]>([]);
+  private readonly loading = signal(true);
 
   private readonly subscription = inject(EmployeeLoaderService)
     .loadEmployees()

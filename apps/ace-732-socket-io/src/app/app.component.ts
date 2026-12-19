@@ -11,5 +11,5 @@ import { SocketService } from './socket.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly visitCount = inject(SocketService).message;
+  private readonly visitCount = inject(SocketService).message;
 }

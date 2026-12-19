@@ -31,7 +31,7 @@ interface ISwapiStarShipResponse {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected starships: { name: string }[] = [];
+  private starships: { name: string }[] = [];
 
   private cdr = inject(ChangeDetectorRef);
 

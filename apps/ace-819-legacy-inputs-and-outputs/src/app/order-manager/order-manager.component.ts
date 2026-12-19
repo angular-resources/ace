@@ -11,10 +11,10 @@ import { OrderListComponent } from '../order-list/order-list.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrderManagerComponent {
-  protected orderList = fakeApiOrders;
-  protected selectedOrder: Order | undefined;
+  private orderList = fakeApiOrders;
+  private selectedOrder: Order | undefined;
 
-  protected setOrder(order: Order) {
+  private setOrder(order: Order) {
     this.selectedOrder = order;
   }
 }

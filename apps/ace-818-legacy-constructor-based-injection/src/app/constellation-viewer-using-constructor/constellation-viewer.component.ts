@@ -30,13 +30,13 @@ import { ConstellationLoader } from './constellation-loader.service';
 export default class ConstellationViewerComponent {
   public readonly id = input<string | undefined>();
 
-  protected readonly imageZoomed = signal(false);
-  protected readonly imageLoaded = signal(false);
+  private readonly imageZoomed = signal(false);
+  private readonly imageLoaded = signal(false);
 
-  protected readonly colorScheme$;
-  protected readonly constellations$;
+  private readonly colorScheme$;
+  private readonly constellations$;
 
-  protected readonly selectedConstellation$ = toObservable(this.id).pipe(
+  private readonly selectedConstellation$ = toObservable(this.id).pipe(
     switchMap(iauAbbreviation => {
       this.imageLoaded.set(false);
       this.imageZoomed.set(false);

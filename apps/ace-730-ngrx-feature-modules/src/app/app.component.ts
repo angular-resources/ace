@@ -18,5 +18,5 @@ import { selectUserName } from './user-profile/user-profile.selectors';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly userName = inject(Store).select(selectUserName);
+  private readonly userName = inject(Store).select(selectUserName);
 }

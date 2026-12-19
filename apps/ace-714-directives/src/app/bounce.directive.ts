@@ -7,7 +7,7 @@ import { Directive, OnDestroy, input, signal } from '@angular/core';
   },
 })
 export class BounceDirective implements OnDestroy {
-  protected readonly transform = signal('');
+  private readonly transform = signal('');
 
   // Note that this input is not required, because the default is
   // enough

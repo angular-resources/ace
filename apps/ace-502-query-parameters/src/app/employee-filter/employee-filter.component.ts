@@ -26,7 +26,7 @@ export class EmployeeFilterComponent implements OnDestroy {
 
   private readonly subscription: Subscription;
 
-  protected readonly employeeFilter: FormControl<string | null>;
+  private readonly employeeFilter: FormControl<string | null>;
 
   constructor() {
     const route = inject(ActivatedRoute);

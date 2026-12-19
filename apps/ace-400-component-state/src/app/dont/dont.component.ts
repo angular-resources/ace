@@ -17,33 +17,33 @@ import { WorkTaskListComponent } from './work-task-list/work-task-list.component
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class DontComponent {
-  protected readonly doneWork = signal<Task[]>([
+  private readonly doneWork = signal<Task[]>([
     { label: 'file paperwork' },
     { label: 'send emails' },
     { label: 'work on project A' },
     { label: 'submit report to manager' },
   ]);
 
-  protected readonly todoWork = signal<Task[]>([
+  private readonly todoWork = signal<Task[]>([
     { label: 'work on project B' },
     { label: 'update task list' },
   ]);
 
-  protected readonly doneHome = signal<Task[]>([
+  private readonly doneHome = signal<Task[]>([
     { label: 'cook dinner' },
     { label: 'go grocery shopping' },
     { label: 'sweep the floors' },
     { label: 'do the laundry' },
   ]);
 
-  protected readonly todoHome = signal<Task[]>([
+  private readonly todoHome = signal<Task[]>([
     { label: 'fix the leaky faucet' },
     { label: 'mow the lawn' },
   ]);
 
   // This method is a perfect example of the complexity that's created
   // when all state is (poorly) managed in one location.
-  protected toggleTask(task: Task, complete: boolean, type: string) {
+  private toggleTask(task: Task, complete: boolean, type: string) {
     if (complete && type === 'work') {
       this.doneWork.update(arr => arr.filter(curTask => curTask !== task));
       this.todoWork.update(arr => [...arr, task]);
@@ -59,7 +59,7 @@ export default class DontComponent {
     }
   }
 
-  protected completeAll() {
+  private completeAll() {
     this.doneHome.update(arr => [...arr, ...this.todoHome()]);
     this.doneWork.update(arr => [...arr, ...this.todoWork()]);
     this.todoHome.set([]);

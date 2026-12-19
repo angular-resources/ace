@@ -14,27 +14,27 @@ const schedule: Record<string, string> = {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly name = signal('John Doe');
-  protected readonly message = signal('Please Clock In');
-  protected readonly currentSchedule = signal(
+  private readonly name = signal('John Doe');
+  private readonly message = signal('Please Clock In');
+  private readonly currentSchedule = signal(
     'Hover to see selected work times',
   );
 
-  protected clockIn(ev: PointerEvent) {
+  private clockIn(ev: PointerEvent) {
     this.message.set(
       'Clocked in as ' + (ev.shiftKey ? 'manager' : 'employee'),
     );
   }
 
-  protected clockOut() {
+  private clockOut() {
     this.message.set('Have a nice day!');
   }
 
-  protected showSchedule(day: string) {
+  private showSchedule(day: string) {
     this.currentSchedule.set(schedule[day]);
   }
 
-  protected clearSchedule() {
+  private clearSchedule() {
     this.currentSchedule.set('Hover to see selected work times');
   }
 }

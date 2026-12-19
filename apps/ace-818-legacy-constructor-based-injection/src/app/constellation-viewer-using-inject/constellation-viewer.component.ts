@@ -33,15 +33,15 @@ export default class ConstellationViewerComponent {
     optional: true,
   });
 
-  protected readonly imageZoomed = signal(false);
-  protected readonly imageLoaded = signal(false);
+  private readonly imageZoomed = signal(false);
+  private readonly imageLoaded = signal(false);
 
-  protected readonly colorScheme$ = inject(ColorSchemeObserver).observe();
+  private readonly colorScheme$ = inject(ColorSchemeObserver).observe();
 
-  protected readonly constellations$ =
+  private readonly constellations$ =
     this.constellationLoader.getConstellations();
 
-  protected readonly selectedConstellation$ = toObservable(this.id).pipe(
+  private readonly selectedConstellation$ = toObservable(this.id).pipe(
     switchMap(iauAbbreviation => {
       this.imageLoaded.set(false);
       this.imageZoomed.set(false);

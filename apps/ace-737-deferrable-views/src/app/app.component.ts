@@ -32,7 +32,7 @@ import { WhenComponent } from './when/when.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly triggers = signal([
+  private readonly triggers = signal([
     'Idle',
     'Viewport',
     'Interaction',
@@ -44,13 +44,13 @@ export class AppComponent {
     'Prefetched',
   ] as const);
 
-  protected readonly currentTab =
+  private readonly currentTab =
     signal<ReturnType<typeof this.triggers>[number]>('Idle');
 
-  protected readonly whenCondition = new FormControl(1, {
+  private readonly whenCondition = new FormControl(1, {
     nonNullable: true,
   });
-  protected readonly whenConditionMultiple = new FormControl(1, {
+  private readonly whenConditionMultiple = new FormControl(1, {
     nonNullable: true,
   });
 }

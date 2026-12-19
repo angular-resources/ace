@@ -31,7 +31,7 @@ export class ScoreComponent {
   });
   public readonly notify = output<string>();
 
-  protected onNotify() {
+  private onNotify() {
     this.notify.emit('Your score was ' + this.value());
   }
 }
