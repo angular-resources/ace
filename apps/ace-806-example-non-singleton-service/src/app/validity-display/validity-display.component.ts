@@ -13,8 +13,8 @@ import { CarStateService } from '../car-state.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ValidityDisplayComponent {
-  protected readonly ok: Observable<boolean>;
-  protected readonly message: Observable<string>;
+  private readonly ok: Observable<boolean>;
+  private readonly message: Observable<string>;
 
   constructor() {
     const carStateService = inject(CarStateService);

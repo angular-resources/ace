@@ -19,7 +19,7 @@ export class EmployeeComponent {
 
   protected readonly heading = signal('Employees');
 
-  protected selectEmployee(employee: Employee) {
+  private selectEmployee(employee: Employee) {
     this.selectEmp.emit(employee);
   }
 }

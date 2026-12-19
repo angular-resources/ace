@@ -24,7 +24,7 @@ export class AppComponent {
   // reset any of your controls to a `null` value. Learn more here:
   // <https://angular.dev/guide/forms/typed-forms#nullability>
 
-  protected readonly details = inject(FormBuilder).group({
+  private readonly details = inject(FormBuilder).group({
     firstName: ['', Validators.required],
     lastName: ['', Validators.required],
     middleInitial: ['', Validators.maxLength(1)],
@@ -36,13 +36,13 @@ export class AppComponent {
     status: ['Active', Validators.required],
   });
 
-  protected readonly departments = signal(['HR', 'Payroll']);
+  private readonly departments = signal(['HR', 'Payroll']);
 
-  protected saveEmployeeDetails(): void {
+  private saveEmployeeDetails(): void {
     console.log('Form Submitted', this.details.value);
   }
 
-  protected logTheForm(): void {
+  private logTheForm(): void {
     console.log('form: ', this.details);
   }
 }

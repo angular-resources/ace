@@ -14,5 +14,5 @@ import { EmployeeService } from './employee.service';
   imports: [AsyncPipe],
 })
 export class AppComponent {
-  protected readonly team = inject(EmployeeService).getList();
+  private readonly team = inject(EmployeeService).getList();
 }

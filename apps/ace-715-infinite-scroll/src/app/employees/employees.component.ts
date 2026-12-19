@@ -26,9 +26,9 @@ import { Employee, EmployeeService } from './employees.service';
 export class EmployeesComponent {
   private readonly employeeService = inject(EmployeeService);
 
-  protected readonly doneLoading: Observable<boolean>;
+  private readonly doneLoading: Observable<boolean>;
   private readonly fetchEmployees = new Subject<void>();
-  protected readonly employees: Observable<Employee[]>;
+  private readonly employees: Observable<Employee[]>;
 
   constructor() {
     const pagedResults = this.fetchEmployees.pipe(
@@ -53,7 +53,7 @@ export class EmployeesComponent {
     );
   }
 
-  protected loadMore() {
+  private loadMore() {
     console.log('Loading...');
     this.fetchEmployees.next();
   }

@@ -33,12 +33,12 @@ interface Car {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly value12345 = signal(12345);
-  protected readonly valueEmptyString = signal('');
-  protected readonly valueHi = signal('Hi!');
-  protected readonly myDate = signal(new Date());
+  private readonly value12345 = signal(12345);
+  private readonly valueEmptyString = signal('');
+  private readonly valueHi = signal('Hi!');
+  private readonly myDate = signal(new Date());
 
-  protected readonly cars = signal<Car[]>([
+  private readonly cars = signal<Car[]>([
     { brand: 'Toyota', year: 2014, color: 'Red' },
     { brand: 'Toyota', year: 2011, color: 'Green' },
     { brand: 'Ford', year: 2005, color: 'Black' },
@@ -46,7 +46,7 @@ export class AppComponent {
     { brand: 'Ford', year: 2013, color: 'Yellow' },
   ]);
 
-  protected readonly items = signal([
+  private readonly items = signal([
     'pqr',
     '123',
     'xyzpqrdef',

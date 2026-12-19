@@ -29,15 +29,15 @@ const todoList = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class UserDashboardComponent {
-  protected readonly showProfile = signal(true);
-  protected readonly nextMeetings = signal(meetings);
-  protected readonly todos = signal(todoList);
+  private readonly showProfile = signal(true);
+  private readonly nextMeetings = signal(meetings);
+  private readonly todos = signal(todoList);
 
-  protected readonly showHideProfileMessage = computed(
+  private readonly showHideProfileMessage = computed(
     () => (this.showProfile() ? 'Hide' : 'Show') + ' Profile',
   );
 
-  protected addTodo() {
+  private addTodo() {
     this.todos.update(list => [
       { label: `Task ${list.length + 1}` },
       ...list,

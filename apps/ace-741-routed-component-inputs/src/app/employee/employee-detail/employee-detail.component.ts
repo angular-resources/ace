@@ -24,7 +24,7 @@ export default class EmployeeDetailComponent {
 
   private readonly loader = inject(EmployeeLoader);
 
-  protected employee$: Observable<Employee> | undefined;
+  private employee$: Observable<Employee> | undefined;
 
   constructor() {
     effect(() => {

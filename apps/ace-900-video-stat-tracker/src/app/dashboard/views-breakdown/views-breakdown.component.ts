@@ -14,5 +14,5 @@ import { GraphService } from './graph.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ViewsBreakdownComponent {
-  protected readonly graphData = inject(GraphService).graphData;
+  private readonly graphData = inject(GraphService).graphData;
 }

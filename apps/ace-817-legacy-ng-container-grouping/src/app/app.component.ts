@@ -17,11 +17,11 @@ import { adjectives, proglangs, terms } from './data';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly descriptorsControl: FormControl = new FormControl();
-  protected showDetails = false;
-  protected terms = terms;
-  protected adjectives: string[] = [];
-  protected programmingLanguages = proglangs;
+  private readonly descriptorsControl: FormControl = new FormControl();
+  private showDetails = false;
+  private terms = terms;
+  private adjectives: string[] = [];
+  private programmingLanguages = proglangs;
 
   constructor() {
     this.descriptorsControl.valueChanges

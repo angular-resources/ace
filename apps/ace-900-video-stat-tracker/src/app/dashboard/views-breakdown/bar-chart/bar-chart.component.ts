@@ -11,7 +11,7 @@ import { GraphData, Rect } from '../graph-helper';
 export class BarChartComponent {
   public readonly graphData = input.required<GraphData | undefined>();
 
-  protected positionAndSizeOf(rect: Rect) {
+  private positionAndSizeOf(rect: Rect) {
     return [rect.x, rect.y, rect.width, rect.height].join(';');
   }
 }

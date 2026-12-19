@@ -23,7 +23,7 @@ export class VideoContainerComponent {
 
   private readonly domSanitizer = inject(DomSanitizer);
 
-  protected readonly videoUrl = computed<SafeUrl | undefined>(() => {
+  private readonly videoUrl = computed<SafeUrl | undefined>(() => {
     // iframe src attributes are a potential source of attack. Tell
     // Angular we have vetted the URL as safe to use.
     //

@@ -14,22 +14,22 @@ import { FormDeactivateCheck } from './form-deactivate.guard';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BigFormComponent implements FormDeactivateCheck {
-  protected readonly bigFormGroup = inject(NonNullableFormBuilder).group({
+  private readonly bigFormGroup = inject(NonNullableFormBuilder).group({
     importantInfo: ['This is important information!'],
   });
 
-  protected savedFormValue = this.bigFormGroup.value;
+  private savedFormValue = this.bigFormGroup.value;
 
   public hasUnsavedChanges() {
     return this.bigFormGroup.dirty;
   }
 
-  protected saveChanges() {
+  private saveChanges() {
     this.savedFormValue = this.bigFormGroup.value;
     this.bigFormGroup.reset(this.bigFormGroup.value);
   }
 
-  protected discardChanges() {
+  private discardChanges() {
     this.bigFormGroup.reset(this.savedFormValue);
   }
 }

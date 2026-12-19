@@ -12,7 +12,5 @@ import { UsStatesSelectorComponent } from './us-states-selector/us-states-select
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly usStateSelector = new FormControl<string | null>(
-    null,
-  );
+  private readonly usStateSelector = new FormControl<string | null>(null);
 }

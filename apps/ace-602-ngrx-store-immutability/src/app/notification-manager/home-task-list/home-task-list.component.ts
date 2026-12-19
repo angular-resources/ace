@@ -24,14 +24,14 @@ import { Task } from '../../types';
 export class HomeTaskListComponent {
   private readonly store = inject(Store);
 
-  protected readonly done = this.store.select(selectDoneHome);
-  protected readonly todo = this.store.select(selectTodoHome);
+  private readonly done = this.store.select(selectDoneHome);
+  private readonly todo = this.store.select(selectTodoHome);
 
-  protected taskCompleted(task: Task) {
+  private taskCompleted(task: Task) {
     this.store.dispatch(homeTaskActions.taskCompleted({ task }));
   }
 
-  protected taskReset(task: Task) {
+  private taskReset(task: Task) {
     this.store.dispatch(homeTaskActions.taskReset({ task }));
   }
 }

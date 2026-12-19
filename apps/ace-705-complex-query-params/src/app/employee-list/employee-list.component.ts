@@ -23,7 +23,7 @@ export class EmployeeListComponent {
 
   private readonly router = inject(Router);
 
-  protected readonly headers = signal([
+  private readonly headers = signal([
     {
       propertyName: 'firstName',
       display: 'First Name',
@@ -42,7 +42,7 @@ export class EmployeeListComponent {
     },
   ]);
 
-  protected headerClicked(sortBy: string) {
+  private headerClicked(sortBy: string) {
     const options = this.options();
     if (options?.sortBy === sortBy) {
       this.changeDirection(options);

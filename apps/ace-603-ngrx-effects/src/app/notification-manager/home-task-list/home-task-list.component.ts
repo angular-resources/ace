@@ -21,10 +21,10 @@ import { Task } from '../../types';
 export class HomeTaskListComponent {
   private readonly store = inject(Store);
 
-  protected readonly done = this.store.select(selectDoneHome);
-  protected readonly todo = this.store.select(selectTodoHome);
+  private readonly done = this.store.select(selectDoneHome);
+  private readonly todo = this.store.select(selectTodoHome);
 
-  protected homeTask(task: Task, complete: boolean) {
+  private homeTask(task: Task, complete: boolean) {
     this.store.dispatch(homeTaskActions.setHomeTask({ task, complete }));
   }
 }

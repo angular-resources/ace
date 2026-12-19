@@ -23,7 +23,7 @@ export class EmployeeFilterComponent implements OnDestroy {
 
   private readonly router = inject(Router);
 
-  protected readonly filter = new FormControl();
+  private readonly filter = new FormControl();
 
   private readonly controlSub = this.filter.valueChanges
     .pipe(debounceTime(300), distinctUntilChanged())

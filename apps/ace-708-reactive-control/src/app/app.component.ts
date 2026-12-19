@@ -13,14 +13,14 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly name = new FormControl('', Validators.required);
-  protected readonly outputValue = signal('');
+  private readonly name = new FormControl('', Validators.required);
+  private readonly outputValue = signal('');
 
-  protected setValue() {
+  private setValue() {
     this.name.setValue('Set from code');
   }
 
-  protected useValue() {
+  private useValue() {
     this.outputValue.set('testing 123 - ' + this.name.value);
   }
 }

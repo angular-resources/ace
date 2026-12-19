@@ -17,7 +17,7 @@ import { fiveValidator, matchingPasswordValidator } from './validators';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly loginFormGroup = inject(NonNullableFormBuilder).group(
+  private readonly loginFormGroup = inject(NonNullableFormBuilder).group(
     {
       login: ['user', Validators.required],
       password: [
@@ -33,11 +33,11 @@ export class AppComponent {
     },
   );
 
-  protected onLogin(): void {
+  private onLogin(): void {
     console.log('Form Submitted', this.loginFormGroup.value);
   }
 
-  protected logTheForm(): void {
+  private logTheForm(): void {
     console.log('form: ', this.loginFormGroup);
   }
 }

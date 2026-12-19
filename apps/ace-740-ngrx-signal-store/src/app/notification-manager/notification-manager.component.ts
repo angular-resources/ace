@@ -19,7 +19,7 @@ export class NotificationManagerComponent {
   private readonly workTaskStore = inject(WorkTaskStore);
   private readonly modalSvc = inject(ModalService);
 
-  protected completeAll() {
+  private completeAll() {
     if (this.modalSvc.confirm('Are you sure?')) {
       this.homeTaskStore.completeAll();
       this.workTaskStore.completeAll();

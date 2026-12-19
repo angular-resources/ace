@@ -6,14 +6,14 @@ import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly n = signal(0);
-  protected readonly food = signal('apple');
+  private readonly n = signal(0);
+  private readonly food = signal('apple');
 
-  protected increment() {
+  private increment() {
     this.n.update(n => n + 1);
   }
 
-  protected results() {
+  private results() {
     if (this.n() > 1 && this.n() < 5) {
       return this.n();
     }

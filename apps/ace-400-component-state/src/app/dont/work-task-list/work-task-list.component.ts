@@ -22,7 +22,7 @@ export class WorkTaskListComponent {
   public readonly todo = input.required<Task[]>();
   public readonly toggleTask = output<TaskToggle>();
 
-  protected toggle(outputTask: Task, outputComplete: boolean) {
+  private toggle(outputTask: Task, outputComplete: boolean) {
     this.toggleTask.emit({
       task: outputTask,
       complete: outputComplete,

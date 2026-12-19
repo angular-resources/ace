@@ -12,5 +12,5 @@ import { EmployeeLoaderService } from '../employee-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EmployeeListComponent {
-  protected readonly list = inject(EmployeeLoaderService).getList();
+  private readonly list = inject(EmployeeLoaderService).getList();
 }

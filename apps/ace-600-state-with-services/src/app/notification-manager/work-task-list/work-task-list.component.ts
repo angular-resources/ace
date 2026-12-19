@@ -17,14 +17,14 @@ import { WorkTaskListService } from './work-task-list.service';
 export class WorkTaskListComponent {
   private readonly workTaskListService = inject(WorkTaskListService);
 
-  protected readonly done = toSignal(this.workTaskListService.done, {
+  private readonly done = toSignal(this.workTaskListService.done, {
     initialValue: [],
   });
-  protected readonly todo = toSignal(this.workTaskListService.todo, {
+  private readonly todo = toSignal(this.workTaskListService.todo, {
     initialValue: [],
   });
 
-  protected setStatus(task: Task, complete: boolean) {
+  private setStatus(task: Task, complete: boolean) {
     this.workTaskListService.setTaskStatus(task, complete);
   }
 }

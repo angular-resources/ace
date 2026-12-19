@@ -22,29 +22,24 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly inputFormGroup = inject(NonNullableFormBuilder).group(
-    {
-      input: ['', Validators.nullValidator, simpleAsyncValidator],
-      zip: [
-        '',
-        [
-          Validators.minLength(5),
-          Validators.maxLength(5),
-          Validators.required,
-        ],
-        [
-          slowAsyncValidator,
-          westernZipValidatorFactory(inject(HttpClient)),
-        ],
+  private readonly inputFormGroup = inject(NonNullableFormBuilder).group({
+    input: ['', Validators.nullValidator, simpleAsyncValidator],
+    zip: [
+      '',
+      [
+        Validators.minLength(5),
+        Validators.maxLength(5),
+        Validators.required,
       ],
-    },
-  );
+      [slowAsyncValidator, westernZipValidatorFactory(inject(HttpClient))],
+    ],
+  });
 
-  protected onFormSubmit(): void {
+  private onFormSubmit(): void {
     console.log('submitted', this.inputFormGroup.value);
   }
 
-  protected logTheForm(): void {
+  private logTheForm(): void {
     console.log('form', this.inputFormGroup);
   }
 }

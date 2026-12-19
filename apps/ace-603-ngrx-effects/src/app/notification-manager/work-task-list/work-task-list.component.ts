@@ -21,10 +21,10 @@ import {
 export class WorkTaskListComponent {
   private readonly store = inject(Store);
 
-  protected readonly done = this.store.select(selectDoneWork);
-  protected readonly todo = this.store.select(selectTodoWork);
+  private readonly done = this.store.select(selectDoneWork);
+  private readonly todo = this.store.select(selectTodoWork);
 
-  protected workTask(task: Task, complete: boolean) {
+  private workTask(task: Task, complete: boolean) {
     this.store.dispatch(workTaskActions.setWorkTask({ task, complete }));
   }
 }

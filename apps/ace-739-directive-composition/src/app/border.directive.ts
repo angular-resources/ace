@@ -9,7 +9,7 @@ import { Directive, model } from '@angular/core';
 export class BorderDirective {
   public readonly color = model('var(--ace-border-color)');
 
-  protected getBorderColor() {
+  private getBorderColor() {
     return `5px solid ${this.color()}`;
   }
 }

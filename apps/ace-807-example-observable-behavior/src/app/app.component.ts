@@ -18,10 +18,10 @@ interface Person {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected showData = true;
-  protected showExtraTime = true;
+  private showData = true;
+  private showExtraTime = true;
 
-  protected readonly name = inject(HttpClient)
+  private readonly name = inject(HttpClient)
     .get<Person>('https://swapi.dev/api/people/11/', {
       headers: jsonRequestHeaders,
     })
@@ -31,7 +31,7 @@ export class AppComponent {
     );
 
   // Example of making an Observable:
-  protected readonly time = new Observable<number>(
+  private readonly time = new Observable<number>(
     (observer: Observer<number>) => {
       console.log('Subscribing to time');
       const handle = window.setInterval(() => {

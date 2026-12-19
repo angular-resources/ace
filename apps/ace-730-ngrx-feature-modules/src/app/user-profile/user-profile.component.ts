@@ -24,22 +24,20 @@ import { UserProfile } from './user-profile.types';
 export default class UserProfileComponent {
   private readonly store = inject(Store);
 
-  protected readonly profileForm = inject(NonNullableFormBuilder).group({
+  private readonly profileForm = inject(NonNullableFormBuilder).group({
     name: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
     phone: ['', Validators.required],
   });
 
-  protected readonly userProfile = this.store
-    .select(selectUserProfile)
-    .pipe(
-      tap(p => {
-        this.profileForm.patchValue(p || {}, { emitEvent: false });
-        this.profileForm.reset(this.profileForm.value); // resets pristine flag
-      }),
-    );
+  private readonly userProfile = this.store.select(selectUserProfile).pipe(
+    tap(p => {
+      this.profileForm.patchValue(p || {}, { emitEvent: false });
+      this.profileForm.reset(this.profileForm.value); // resets pristine flag
+    }),
+  );
 
-  protected saveUser(userProfile: UserProfile) {
+  private saveUser(userProfile: UserProfile) {
     const profile: UserProfile = {
       ...userProfile,
       ...this.profileForm.value,

@@ -30,7 +30,7 @@ export class EmployeeExplorerComponent {
   // update the employee-explorer.component.html as well to see it in
   // action filter = new FormControl('');
 
-  protected employeeIsSelected(emp: Employee) {
+  private employeeIsSelected(emp: Employee) {
     return this.selectedEmployees().find(e => e.id === emp.id);
   }
 

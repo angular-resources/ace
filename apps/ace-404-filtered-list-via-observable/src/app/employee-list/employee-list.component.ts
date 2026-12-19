@@ -38,7 +38,7 @@ import { EmployeeLoaderService } from '../employee-loader.service';
 export class EmployeeListComponent {
   // The sort options will always have a value that is the name of a
   // property on Employee.
-  protected readonly sortCriteria = signal<
+  private readonly sortCriteria = signal<
     {
       display: string;
       value: keyof Employee;
@@ -51,20 +51,20 @@ export class EmployeeListComponent {
   // Tell TypeScript that the value of this will always be a
   // property of Employee, which works because of the type of
   // sortCriteria.
-  protected readonly sort = new FormControl<keyof Employee>(
+  private readonly sort = new FormControl<keyof Employee>(
     this.sortCriteria()[0].value,
     {
       nonNullable: true,
     },
   );
 
-  protected readonly nameFilter = new FormControl('', {
+  private readonly nameFilter = new FormControl('', {
     nonNullable: true,
   });
 
-  protected readonly filteredList: Observable<Employee[]>;
-  protected readonly selectedId = new Subject<number>();
-  protected readonly selectedEmployee: Observable<Employee>;
+  private readonly filteredList: Observable<Employee[]>;
+  private readonly selectedId = new Subject<number>();
+  private readonly selectedEmployee: Observable<Employee>;
 
   constructor() {
     const loader = inject(EmployeeLoaderService);

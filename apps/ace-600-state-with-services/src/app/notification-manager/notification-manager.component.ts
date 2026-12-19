@@ -16,7 +16,7 @@ export class NotificationManagerComponent {
   private readonly workTaskListService = inject(WorkTaskListService);
   private readonly homeTaskListService = inject(HomeTaskListService);
 
-  protected completeAll() {
+  private completeAll() {
     this.homeTaskListService.completeAll();
     this.workTaskListService.completeAll();
   }

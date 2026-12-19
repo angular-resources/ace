@@ -18,7 +18,7 @@ export class WheelSelectorComponent {
 
   // If you need to combine synchronous and asynchronous data
   // in the template, do it in TypeScript.
-  protected readonly typesAndQtys = this.carStateService.state.pipe(
+  private readonly typesAndQtys = this.carStateService.state.pipe(
     map(carState =>
       carState.wheelQtys.map((q, index) => ({
         wt: wheelTypes[index],
@@ -27,11 +27,11 @@ export class WheelSelectorComponent {
     ),
   );
 
-  protected more(i: number) {
+  private more(i: number) {
     this.carStateService.changeWheelQty(i, 1);
   }
 
-  protected less(i: number) {
+  private less(i: number) {
     this.carStateService.changeWheelQty(i, -1);
   }
 }

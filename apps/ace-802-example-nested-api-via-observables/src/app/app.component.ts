@@ -11,5 +11,5 @@ import { StarshipApiService } from './starship-api.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly starships = inject(StarshipApiService).starships();
+  private readonly starships = inject(StarshipApiService).starships();
 }

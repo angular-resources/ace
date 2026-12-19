@@ -21,8 +21,8 @@ interface Employee {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly employees = signal<Employee[]>([]);
-  protected readonly loading = signal(true);
+  private readonly employees = signal<Employee[]>([]);
+  private readonly loading = signal(true);
 
   constructor() {
     const http = inject(HttpClient);

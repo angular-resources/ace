@@ -14,7 +14,7 @@ import * as EmployeesSelectors from '../employees.selectors';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class CurrentEmployeesComponent {
-  protected readonly employeeList = inject(Store).select(
+  private readonly employeeList = inject(Store).select(
     EmployeesSelectors.selectCurrentEmployees,
   );
 }

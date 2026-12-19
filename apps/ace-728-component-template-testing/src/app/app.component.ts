@@ -12,7 +12,7 @@ import { ScoreComponent } from './score/score.component';
   imports: [ScoreComponent],
 })
 export class AppComponent {
-  protected onNotify(notification: string) {
+  private onNotify(notification: string) {
     window.alert(notification);
   }
 }

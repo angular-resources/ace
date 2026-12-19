@@ -28,8 +28,8 @@ import { EmployeeLoaderService } from '../employee-loader.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class EmployeeViewerComponent {
-  protected readonly filteredList: Signal<Employee[]>;
-  protected readonly selectedEmployee: Signal<Employee | undefined>;
+  private readonly filteredList: Signal<Employee[]>;
+  private readonly selectedEmployee: Signal<Employee | undefined>;
 
   constructor() {
     const employeeLoader = inject(EmployeeLoaderService);

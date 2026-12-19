@@ -25,15 +25,15 @@ export class FormToppingsComponent {
   public readonly toppings =
     input.required<FormArray<FormControl<string>>>();
 
-  protected get toppingControls() {
+  private get toppingControls() {
     return (this.toppings().controls ?? []) as FormControl[];
   }
 
-  protected addNewTopping() {
+  private addNewTopping() {
     this.toppings().push(this.fb.control(''));
   }
 
-  protected removeTopping(toppingIndex: number) {
+  private removeTopping(toppingIndex: number) {
     this.toppings().removeAt(toppingIndex);
   }
 }

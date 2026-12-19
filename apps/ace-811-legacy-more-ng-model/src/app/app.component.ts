@@ -15,12 +15,12 @@ interface IColor {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected version = 'Beta';
-  protected person = '';
-  protected favoriteColor = 'Blue';
-  protected show = false;
+  private version = 'Beta';
+  private person = '';
+  private favoriteColor = 'Blue';
+  private show = false;
 
-  protected colors: IColor[] = [
+  private colors: IColor[] = [
     {
       code: 'Blue',
       display: 'Blue ish',

@@ -17,7 +17,7 @@ export class TodoListComponent {
   public readonly icon = input('');
   public readonly setTaskStatus = output<Task>();
 
-  protected setStat(task: Task) {
+  private setStat(task: Task) {
     this.setTaskStatus.emit(task);
   }
 }

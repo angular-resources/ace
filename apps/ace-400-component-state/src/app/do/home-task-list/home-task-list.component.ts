@@ -10,19 +10,19 @@ import { Task } from '../../types';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomeTaskListComponent {
-  protected readonly done = signal<Task[]>([
+  private readonly done = signal<Task[]>([
     { label: 'cook dinner' },
     { label: 'go grocery shopping' },
     { label: 'sweep the floors' },
     { label: 'do the laundry' },
   ]);
 
-  protected readonly todo = signal<Task[]>([
+  private readonly todo = signal<Task[]>([
     { label: 'fix the leaky faucet' },
     { label: 'mow the lawn' },
   ]);
 
-  protected toggleTask(task: Task, complete: boolean) {
+  private toggleTask(task: Task, complete: boolean) {
     if (complete) {
       this.done.update(arr => arr.filter(curTask => curTask !== task));
       this.todo.update(arr => [...arr, task]);

@@ -48,7 +48,7 @@ function sampleAnnouncements() {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly announcements = signal<Announcement[]>(
+  private readonly announcements = signal<Announcement[]>(
     sampleAnnouncements(),
   );
 }

@@ -30,11 +30,11 @@ const todoList = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class UserDashboardComponent {
-  protected showProfile = true;
-  protected nextMeetings = meetings;
-  protected todos = todoList;
+  private showProfile = true;
+  private nextMeetings = meetings;
+  private todos = todoList;
 
-  protected addTodo() {
+  private addTodo() {
     this.todos.push(`Task ${this.todos.length + 1}`);
   }
 }

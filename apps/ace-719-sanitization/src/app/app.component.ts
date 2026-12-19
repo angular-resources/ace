@@ -16,7 +16,7 @@ import { DomSanitizer } from '@angular/platform-browser';
 export class AppComponent {
   private readonly sanitizer = inject(DomSanitizer);
 
-  protected readonly stringWithHtml = signal(`
+  private readonly stringWithHtml = signal(`
     <button type="button" onClick="window.alert('Hello from JavaScript');">
       Press Me
     </button>
@@ -24,7 +24,7 @@ export class AppComponent {
   `);
 
   // TODO: Make sure the HTML is actually safe. :)
-  protected readonly htmlProperty = computed(() =>
+  private readonly htmlProperty = computed(() =>
     this.sanitizer.bypassSecurityTrustHtml(this.stringWithHtml()),
   );
 }

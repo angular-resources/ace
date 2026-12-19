@@ -15,6 +15,6 @@ import { EmployeeService } from '../employees.service';
 export class EmployeeDashboardComponent {
   private readonly employeeService = inject(EmployeeService);
 
-  protected readonly tableOptions = this.employeeService.tableOptions;
-  protected readonly employees = this.employeeService.employees;
+  private readonly tableOptions = this.employeeService.tableOptions;
+  private readonly employees = this.employeeService.employees;
 }

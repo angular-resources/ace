@@ -22,7 +22,7 @@ import { Employee, EmployeeLoader } from '../employee-loader.service';
 export default class StoreComparatorComponent {
   private readonly el = inject(EmployeeLoader);
 
-  protected readonly easternEmployeeList = this.el
+  private readonly easternEmployeeList = this.el
     .getEasternStoreEmployees()
     .pipe(
       tap(list => {
@@ -30,7 +30,7 @@ export default class StoreComparatorComponent {
       }),
     );
 
-  protected readonly westernEmployeeList = this.el
+  private readonly westernEmployeeList = this.el
     .getWesternStoreEmployees()
     .pipe(
       tap(list => {
@@ -38,14 +38,14 @@ export default class StoreComparatorComponent {
       }),
     );
 
-  protected easternEmployee: Employee | undefined;
-  protected westernEmployee: Employee | undefined;
+  private easternEmployee: Employee | undefined;
+  private westernEmployee: Employee | undefined;
 
-  protected setLeftEmployee(emp: Employee) {
+  private setLeftEmployee(emp: Employee) {
     this.easternEmployee = emp;
   }
 
-  protected setRightEmployee(emp: Employee) {
+  private setRightEmployee(emp: Employee) {
     this.westernEmployee = emp;
   }
 }

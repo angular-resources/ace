@@ -16,10 +16,10 @@ import { HomeTaskListService } from './home-task-list.service';
 export class HomeTaskListComponent {
   private readonly homeTaskListService = inject(HomeTaskListService);
 
-  protected readonly done = this.homeTaskListService.done;
-  protected readonly todo = this.homeTaskListService.todo;
+  private readonly done = this.homeTaskListService.done;
+  private readonly todo = this.homeTaskListService.todo;
 
-  protected setStatus(task: Task, complete: boolean) {
+  private setStatus(task: Task, complete: boolean) {
     this.homeTaskListService.setTaskStatus(task, complete);
   }
 }

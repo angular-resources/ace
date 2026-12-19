@@ -11,5 +11,5 @@ import { upcomingSessions } from './sessions';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly sessions = signal(upcomingSessions);
+  private readonly sessions = signal(upcomingSessions);
 }

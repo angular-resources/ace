@@ -35,8 +35,8 @@ const salesData = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppComponent {
-  protected readonly reportDate = signal(new Date('Dec 25, 2058'));
-  protected readonly expirationDate = signal(new Date('Jan 01, 2059'));
-  protected readonly sales = signal(salesData);
-  protected readonly showJSON = signal(false);
+  private readonly reportDate = signal(new Date('Dec 25, 2058'));
+  private readonly expirationDate = signal(new Date('Jan 01, 2059'));
+  private readonly sales = signal(salesData);
+  private readonly showJSON = signal(false);
 }

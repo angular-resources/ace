@@ -15,15 +15,15 @@ import { CarStateService } from '../car-state.service';
 export class AxleSelectorComponent {
   private readonly carStateService = inject(CarStateService);
 
-  protected readonly n = this.carStateService.state.pipe(
+  private readonly n = this.carStateService.state.pipe(
     map(carState => carState.nAxles),
   );
 
-  protected more() {
+  private more() {
     this.carStateService.changeAxles(1);
   }
 
-  protected less() {
+  private less() {
     this.carStateService.changeAxles(-1);
   }
 }
